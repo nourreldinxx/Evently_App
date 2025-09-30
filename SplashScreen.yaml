@@ -1,0 +1,20 @@
+flutter_native_splash:
+  android: true
+  color: "#f2feff"
+  image: "assets/images/splash.png"
+  branding: "assets/images/route.png"
+
+  color_dark: "#051725"
+  image_dark: "assets/images/splash.png"
+  branding_dark: "assets/images/route.png"
+
+  android_12:
+    color: "#f2feff"
+    image: "assets/images/splash.png"
+    branding: "assets/images/route.png"
+
+    color_dark: "#051725"
+    image_dark: "assets/images/splash.png"
+    branding_dark: "assets/images/route.png"
+
+
